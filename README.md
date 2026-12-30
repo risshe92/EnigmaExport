@@ -1,7 +1,6 @@
 # Enigma Export
 
-An Obsidian plugin that exports your notes as PDF while preserving your currently active theme — what you see is what you get.
-
+An Obsidian plugin that exports your notes as PDF while preserving your currently active theme WYSIWYG
 ## The Problem
 
 Obsidian's built-in PDF export strips your custom theme and outputs a plain, unstyled document. If you use a dark theme or a heavily customized theme, the exported PDF looks nothing like your notes.
